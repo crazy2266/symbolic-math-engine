@@ -1,0 +1,396 @@
+{
+  "generated_at_utc": "2027-01-01T09:27:53+00:00",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "special_a": {
+    "expression": "x^3*sin(x)",
+    "first_derivative": "x^3*cos(x) + 3*x^2*sin(x)",
+    "second_derivative": "-x^3*sin(x) + 6*x^2*cos(x) + 6*x*sin(x)",
+    "first_matches_expected_form": true,
+    "second_matches_expected_form": true,
+    "second_equals_derivative_of_first": true,
+    "max_first_finite_difference_error": 1.1617373729677638e-12,
+    "max_second_finite_difference_error": 1.3935519405094965e-12,
+    "numeric_checks": [
+      {
+        "x": 0.35,
+        "first_symbolic": 0.16629054930320972,
+        "first_numeric": 0.1662905493032083,
+        "first_abs_error": 1.4155343563970746e-15,
+        "second_symbolic": 1.3958225961046187,
+        "second_numeric": 1.3958225961046142,
+        "second_abs_error": 4.440892098500626e-15
+      },
+      {
+        "x": 1.1,
+        "first_symbolic": 3.8388191546404546,
+        "first_numeric": 3.8388191546397716,
+        "first_abs_error": 6.830092047493963e-13,
+        "second_symbolic": 7.9888794217133965,
+        "second_numeric": 7.988879421712003,
+        "second_abs_error": 1.3935519405094965e-12
+      },
+      {
+        "x": 1.9,
+        "first_symbolic": 8.03098681053793,
+        "first_numeric": 8.030986810536769,
+        "first_abs_error": 1.1617373729677638e-12,
+        "second_symbolic": -2.7053033200749326,
+        "second_numeric": -2.705303320074264,
+        "second_abs_error": 6.683542608243442e-13
+      },
+      {
+        "x": -0.8,
+        "first_symbolic": -1.734037529712833,
+        "first_numeric": -1.7340375297128778,
+        "first_abs_error": 4.4853010194856324e-14,
+        "second_symbolic": 5.751376681670269,
+        "second_numeric": 5.751376681670292,
+        "second_abs_error": 2.3092638912203256e-14
+      }
+    ]
+  },
+  "special_b": {
+    "integrand": "sin(x)/(1 + cos(x)^2)",
+    "bounds": [
+      0.0,
+      "pi/2"
+    ],
+    "symbolic_antiderivative": "-atan(cos(x))",
+    "antiderivative_derivative_minus_integrand_is_zero": true,
+    "symbolic_definite_value": 0.7853981633974482,
+    "exact_value": 0.7853981633974483,
+    "symbolic_abs_error": 1.1102230246251565e-16,
+    "numeric_adaptive_simpson": {
+      "value": 0.7853981633974481,
+      "estimated_error": 4.222550622235792e-13,
+      "evaluations": 949,
+      "max_depth_used": 10,
+      "tolerance": 1e-12,
+      "abs_error_vs_pi_over_4": 2.220446049250313e-16
+    }
+  },
+  "special_c": {
+    "seed": 20270101,
+    "requested": 100,
+    "generated": 100,
+    "generation_attempts": 100,
+    "rejected_before_derivative_check": 0,
+    "method": "Richardson-extrapolated five-point central finite difference",
+    "step": 0.002,
+    "tolerance": {
+      "atol": 1e-06,
+      "rtol": 1e-05
+    },
+    "summary": {
+      "passed": 100,
+      "failed": 0,
+      "points_checked": 300,
+      "max_abs_error": 1.4165964046242152e-07,
+      "max_rel_error": 4.7321626950314055e-08,
+      "mean_abs_error": 7.486922262477562e-10
+    },
+    "elapsed_seconds": 0.1310897001530975,
+    "full_report": "reports/random_derivative_report.json"
+  },
+  "special_d": {
+    "groups": {
+      "precedence": [
+        {
+          "expression": "2 + 3 * 4",
+          "expected": 14.0,
+          "actual": 14.0,
+          "passed": true
+        },
+        {
+          "expression": "(2 + 3) * 4",
+          "expected": 20.0,
+          "actual": 20.0,
+          "passed": true
+        },
+        {
+          "expression": "2 ^ 3 ^ 2",
+          "expected": 512.0,
+          "actual": 512.0,
+          "passed": true
+        },
+        {
+          "expression": "-2 ^ 2",
+          "expected": -4.0,
+          "actual": -4.0,
+          "passed": true
+        },
+        {
+          "expression": "(-2)^2",
+          "expected": 4.0,
+          "actual": 4.0,
+          "passed": true
+        },
+        {
+          "expression": "2^-2",
+          "expected": 0.25,
+          "actual": 0.25,
+          "passed": true
+        },
+        {
+          "expression": "1 - 2 - 3",
+          "expected": -4.0,
+          "actual": -4.0,
+          "passed": true
+        },
+        {
+          "expression": "8 / 4 / 2",
+          "expected": 1.0,
+          "actual": 1.0,
+          "passed": true
+        },
+        {
+          "expression": "2 * 3 ^ 2",
+          "expected": 18.0,
+          "actual": 18.0,
+          "passed": true
+        },
+        {
+          "expression": "2 ^ 2 * 3",
+          "expected": 12.0,
+          "actual": 12.0,
+          "passed": true
+        },
+        {
+          "expression": "2 + 3 * 4 ^ 2",
+          "expected": 50.0,
+          "actual": 50.0,
+          "passed": true
+        }
+      ],
+      "parentheses": [
+        {
+          "expression": "(2 + 3) * (4 - 1)",
+          "expected": 15.0,
+          "actual": 15.0,
+          "passed": true
+        },
+        {
+          "expression": "((2 + 3) * 4 - 2) / 3",
+          "expected": 6.0,
+          "actual": 6.0,
+          "passed": true
+        },
+        {
+          "expression": "2 * (3 + (4 - 1) * 2)",
+          "expected": 18.0,
+          "actual": 18.0,
+          "passed": true
+        },
+        {
+          "expression": "(-(2 + 3)) ^ 2",
+          "expected": 25.0,
+          "actual": 25.0,
+          "passed": true
+        },
+        {
+          "expression": "-(-(-2))",
+          "expected": -2.0,
+          "actual": -2.0,
+          "passed": true
+        }
+      ],
+      "negatives": [
+        {
+          "expression": "-3^2",
+          "expected": -9.0,
+          "actual": -9.0,
+          "passed": true
+        },
+        {
+          "expression": "(-3)^2",
+          "expected": 9.0,
+          "actual": 9.0,
+          "passed": true
+        },
+        {
+          "expression": "(-2)^-3",
+          "expected": -0.125,
+          "actual": -0.125,
+          "passed": true
+        },
+        {
+          "expression": "-2 * -3",
+          "expected": 6.0,
+          "actual": 6.0,
+          "passed": true
+        },
+        {
+          "expression": "sin(-x) at x=0.4",
+          "expected": -0.3894183423086505,
+          "actual": -0.3894183423086505,
+          "passed": true
+        },
+        {
+          "expression": "d/dx (-x^2)",
+          "expected": "-2*x",
+          "actual": "-2*x",
+          "passed": true
+        },
+        {
+          "expression": "simplify ((-x)^2)",
+          "expected": "x^2",
+          "actual": "x^2",
+          "passed": true
+        }
+      ],
+      "nested_functions": [
+        {
+          "expression": "sin(cos(tan(x))) at x=0.4",
+          "actual": 0.7906968477465013,
+          "expected": 0.7906968477465013,
+          "passed": true
+        },
+        {
+          "expression": "exp(ln(x^2 + 1)) simplified",
+          "actual": "x^2 + 1",
+          "expected": "x^2 + 1",
+          "passed": true
+        },
+        {
+          "expression": "ln(exp(x)) simplified",
+          "actual": "x",
+          "expected": "x",
+          "passed": true
+        },
+        {
+          "expression": "sqrt(abs(x^2 - 1)) at x=2",
+          "actual": 1.7320508075688772,
+          "expected": 1.7320508075688772,
+          "passed": true
+        },
+        {
+          "expression": "sin(cos(exp(atan(x^2 + 1)))) at x=0.3",
+          "actual": -0.6119963450461233,
+          "expected": -0.6119963450461233,
+          "passed": true
+        }
+      ],
+      "exceptions": [
+        {
+          "label": "empty input",
+          "operation": "parse",
+          "source": "",
+          "expected_error": "ParseError",
+          "actual_error": "ParseError",
+          "passed": true
+        },
+        {
+          "label": "unmatched parenthesis",
+          "operation": "parse",
+          "source": "(x + 1",
+          "expected_error": "ParseError",
+          "actual_error": "ParseError",
+          "passed": true
+        },
+        {
+          "label": "unknown function",
+          "operation": "parse",
+          "source": "foo(x)",
+          "expected_error": "ParseError",
+          "actual_error": "ParseError",
+          "passed": true
+        },
+        {
+          "label": "function without parentheses",
+          "operation": "parse",
+          "source": "sin x",
+          "expected_error": "ParseError",
+          "actual_error": "ParseError",
+          "passed": true
+        },
+        {
+          "label": "invalid character",
+          "operation": "parse",
+          "source": "x @ 2",
+          "expected_error": "LexError",
+          "actual_error": "LexError",
+          "passed": true
+        },
+        {
+          "label": "unbound variable",
+          "operation": "evaluate",
+          "source": "x + 1",
+          "expected_error": "EvaluationError",
+          "actual_error": "EvaluationError",
+          "passed": true
+        },
+        {
+          "label": "division by zero",
+          "operation": "evaluate",
+          "source": "1/0",
+          "expected_error": "EvaluationError",
+          "actual_error": "EvaluationError",
+          "passed": true
+        },
+        {
+          "label": "real-domain error",
+          "operation": "evaluate",
+          "source": "sqrt(-1)",
+          "expected_error": "DomainError",
+          "actual_error": "DomainError",
+          "passed": true
+        },
+        {
+          "label": "overflow",
+          "operation": "evaluate",
+          "source": "exp(1000)",
+          "expected_error": "EvaluationError",
+          "actual_error": "EvaluationError",
+          "passed": true
+        },
+        {
+          "label": "negative base with variable exponent",
+          "operation": "diff",
+          "source": "(-2)^x",
+          "expected_error": "DifferentiationError",
+          "actual_error": "DifferentiationError",
+          "passed": true
+        },
+        {
+          "label": "unsupported integral e^(x^2)",
+          "operation": "integrate",
+          "source": "exp(x^2)",
+          "expected_error": "IntegrationError",
+          "actual_error": "IntegrationError",
+          "passed": true
+        },
+        {
+          "label": "unsupported integral sin(x)/x",
+          "operation": "integrate",
+          "source": "sin(x)/x",
+          "expected_error": "IntegrationError",
+          "actual_error": "IntegrationError",
+          "passed": true
+        },
+        {
+          "label": "unsupported integral |x|",
+          "operation": "integrate",
+          "source": "abs(x)",
+          "expected_error": "IntegrationError",
+          "actual_error": "IntegrationError",
+          "passed": true
+        },
+        {
+          "label": "non-convergent adaptive Simpson",
+          "operation": "quadrature",
+          "source": "sin(50*x), max_depth=1, tol=1e-12",
+          "expected_error": "NumericalIntegrationError",
+          "actual_error": "NumericalIntegrationError",
+          "passed": true
+        }
+      ]
+    },
+    "total_checks": 42,
+    "passed_checks": 42,
+    "all_passed": true
+  },
+  "all_passed": true
+}

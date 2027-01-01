@@ -1,0 +1,3424 @@
+{
+  "seed": 20270101,
+  "requested": 100,
+  "generated": 100,
+  "generation_attempts": 100,
+  "rejected_before_derivative_check": 0,
+  "method": "Richardson-extrapolated five-point central finite difference",
+  "step": 0.002,
+  "tolerance": {
+    "atol": 1e-06,
+    "rtol": 1e-05
+  },
+  "summary": {
+    "passed": 100,
+    "failed": 0,
+    "points_checked": 300,
+    "max_abs_error": 1.4165964046242152e-07,
+    "max_rel_error": 4.7321626950314055e-08,
+    "mean_abs_error": 7.486922262477562e-10
+  },
+  "cases": [
+    {
+      "index": 1,
+      "expression": "exp(cos(3/(2*(x^2 + 1))))",
+      "derivative": "12*x*exp(cos(3/(2*x^2 + 2)))*sin(3/(2*x^2 + 2))/(2*x^2 + 2)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.066714847016319,
+          "numeric": 1.066714847016367,
+          "abs_error": 4.796163466380676e-14,
+          "rel_error": 4.496200160516831e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.3513477093812436,
+          "numeric": 1.3513477093811663,
+          "abs_error": 7.72715225139109e-14,
+          "rel_error": 5.718108076661635e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.8826498229080275,
+          "numeric": 0.8826498229076453,
+          "abs_error": 3.822497873784414e-13,
+          "rel_error": 3.822497873784414e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 3.822497873784414e-13,
+      "max_rel_error": 3.822497873784414e-13,
+      "passed": true
+    },
+    {
+      "index": 2,
+      "expression": "-sqrt(3 + pi^2) + (-x + 1/3)/(x^2 + 2)",
+      "derivative": "-2*x*(-x + 1/3)/(x^2 + 2)^2 - 1/(x^2 + 2)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.46202558784616793,
+          "numeric": -0.4620255878461389,
+          "abs_error": 2.9032332093947844e-14,
+          "rel_error": 2.9032332093947844e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.3045345756328094,
+          "numeric": -0.30453457563295566,
+          "abs_error": 1.4627188349436437e-13,
+          "rel_error": 1.4627188349436437e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.13749517715713758,
+          "numeric": -0.13749517715697165,
+          "abs_error": 1.6592283103022964e-13,
+          "rel_error": 1.6592283103022964e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.6592283103022964e-13,
+      "max_rel_error": 1.6592283103022964e-13,
+      "passed": true
+    },
+    {
+      "index": 3,
+      "expression": "tan(x^6)",
+      "derivative": "6*x^5/cos(x^6)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.04160664809396651,
+          "numeric": 0.041606648093966844,
+          "abs_error": 3.3306690738754696e-16,
+          "rel_error": 3.3306690738754696e-16,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.2727701531275217,
+          "numeric": 1.2727701531275633,
+          "abs_error": 4.1522341120980855e-14,
+          "rel_error": 3.262359744919261e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 46.19517852883392,
+          "numeric": 46.19517867049356,
+          "abs_error": 1.4165964046242152e-07,
+          "rel_error": 3.066546001972807e-09,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.4165964046242152e-07,
+      "max_rel_error": 3.066546001972807e-09,
+      "passed": true
+    },
+    {
+      "index": 4,
+      "expression": "1/((-x + pi)^2 + 1)^2",
+      "derivative": "-2*(2*x - 2*pi)/((-x + pi)^2 + 1)^3",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.016942254130898757,
+          "numeric": 0.01694225413089927,
+          "abs_error": 5.134781488891349e-16,
+          "rel_error": 5.134781488891349e-16,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.030466138986977215,
+          "numeric": 0.030466138986973056,
+          "abs_error": 4.1598668953923834e-15,
+          "rel_error": 4.1598668953923834e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.0626077227792641,
+          "numeric": 0.06260772277925565,
+          "abs_error": 8.451572774959004e-15,
+          "rel_error": 8.451572774959004e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 8.451572774959004e-15,
+      "max_rel_error": 8.451572774959004e-15,
+      "passed": true
+    },
+    {
+      "index": 5,
+      "expression": "(-x - e^3 + e)/(x^2/4 + 3)",
+      "derivative": "-x*(-x - e^3 + e)/(2*(x^2/4 + 3)^2) - 1/(x^2/4 + 3)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.026846968916008074,
+          "numeric": 0.026846968916729688,
+          "abs_error": 7.216137409837842e-13,
+          "rel_error": 7.216137409837842e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.3536964580600167,
+          "numeric": 0.3536964580597231,
+          "abs_error": 2.9359847886212265e-13,
+          "rel_error": 2.9359847886212265e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.6473231659833922,
+          "numeric": 0.647323165983882,
+          "abs_error": 4.897193761621565e-13,
+          "rel_error": 4.897193761621565e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 7.216137409837842e-13,
+      "max_rel_error": 7.216137409837842e-13,
+      "passed": true
+    },
+    {
+      "index": 6,
+      "expression": "-3*x^2 - 2*x - atan(pi)",
+      "derivative": "-6*x - 2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -4.22,
+          "numeric": -4.2199999999996365,
+          "abs_error": 3.632649736573512e-13,
+          "rel_error": 8.608174731216853e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -6.38,
+          "numeric": -6.380000000000044,
+          "abs_error": 4.440892098500626e-14,
+          "rel_error": 6.960645922414726e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -8.78,
+          "numeric": -8.779999999999916,
+          "abs_error": 8.348877145181177e-14,
+          "rel_error": 9.508971691550316e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 3.632649736573512e-13,
+      "max_rel_error": 8.608174731216853e-14,
+      "passed": true
+    },
+    {
+      "index": 7,
+      "expression": "-2*x^3 - x*atan(x)",
+      "derivative": "-6*x^2 - atan(x) - x/(x^2 + 1)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -1.501226308427686,
+          "numeric": -1.5012263084276602,
+          "abs_error": 2.5757174171303632e-14,
+          "rel_error": 1.7157422586259154e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -4.30419929808518,
+          "numeric": -4.304199298085307,
+          "abs_error": 1.270095140171179e-13,
+          "rel_error": 2.950827905985143e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -9.004044227224998,
+          "numeric": -9.004044227223085,
+          "abs_error": 1.9131363160340698e-12,
+          "rel_error": 2.1247522421640623e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.9131363160340698e-12,
+      "max_rel_error": 2.1247522421640623e-13,
+      "passed": true
+    },
+    {
+      "index": 8,
+      "expression": "-2*x/3 + sinh(x) + 4*pi^2/9",
+      "derivative": "cosh(x) - 2/3",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.4025678059836729,
+          "numeric": 0.4025678059840147,
+          "abs_error": 3.4178215813085444e-13,
+          "rel_error": 3.4178215813085444e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.6118281322154958,
+          "numeric": 0.6118281322163064,
+          "abs_error": 8.105738302788268e-13,
+          "rel_error": 8.105738302788268e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 1.0426782116068156,
+          "numeric": 1.0426782116067586,
+          "abs_error": 5.706546346573305e-14,
+          "rel_error": 5.4729697840134695e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 8.105738302788268e-13,
+      "max_rel_error": 8.105738302788268e-13,
+      "passed": true
+    },
+    {
+      "index": 9,
+      "expression": "(x^2 + 3)^(5/2)",
+      "derivative": "5*x*(x^2 + 3)^(3/2)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 10.278334319852597,
+          "numeric": 10.278334319853283,
+          "abs_error": 6.856737400084967e-13,
+          "rel_error": 6.671058934948949e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 24.237614938247532,
+          "numeric": 24.23761493824779,
+          "abs_error": 2.5934809855243657e-13,
+          "rel_error": 1.0700231817907807e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 49.97376747764455,
+          "numeric": 49.97376747763722,
+          "abs_error": 7.332801033044234e-12,
+          "rel_error": 1.4673300419714236e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 7.332801033044234e-12,
+      "max_rel_error": 1.4673300419714236e-13,
+      "passed": true
+    },
+    {
+      "index": 10,
+      "expression": "1/((3 + e^2)*(x^2 + 3)^2)",
+      "derivative": "-4*x/((3 + e^2)*(x^2 + 3)^3)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.004615126413776377,
+          "numeric": -0.004615126413776732,
+          "abs_error": 3.5561831257524545e-16,
+          "rel_error": 3.5561831257524545e-16,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.006374009784708606,
+          "numeric": -0.006374009784709349,
+          "abs_error": 7.424616477180734e-16,
+          "rel_error": 7.424616477180734e-16,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.005561283765143241,
+          "numeric": -0.005561283765142416,
+          "abs_error": 8.248610128269718e-16,
+          "rel_error": 8.248610128269718e-16,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 8.248610128269718e-16,
+      "max_rel_error": 8.248610128269718e-16,
+      "passed": true
+    },
+    {
+      "index": 11,
+      "expression": "2*tanh(x) - 2",
+      "derivative": "2/cosh(x)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.7493797349951368,
+          "numeric": 1.7493797349950528,
+          "abs_error": 8.393286066166183e-14,
+          "rel_error": 4.797864007604682e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.223579140324543,
+          "numeric": 1.2235791403245124,
+          "abs_error": 3.064215547965432e-14,
+          "rel_error": 2.5043051544280797e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.6844955130065766,
+          "numeric": 0.6844955130064008,
+          "abs_error": 1.758593271006248e-13,
+          "rel_error": 1.758593271006248e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.758593271006248e-13,
+      "max_rel_error": 1.758593271006248e-13,
+      "passed": true
+    },
+    {
+      "index": 12,
+      "expression": "sinh(x^2)/((x + pi)^2 + 1)",
+      "derivative": "2*x*cosh(x^2)/((x + pi)^2 + 1) - sinh(x^2)*(2*x + 2*pi)/((x + pi)^2 + 1)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.050602638775770044,
+          "numeric": 0.050602638775767934,
+          "abs_error": 2.1094237467877974e-15,
+          "rel_error": 2.1094237467877974e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.08767154306835252,
+          "numeric": 0.08767154306835513,
+          "abs_error": 2.609024107869118e-15,
+          "rel_error": 2.609024107869118e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.18875680763261374,
+          "numeric": 0.18875680763256897,
+          "abs_error": 4.476974346800944e-14,
+          "rel_error": 4.476974346800944e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.476974346800944e-14,
+      "max_rel_error": 4.476974346800944e-14,
+      "passed": true
+    },
+    {
+      "index": 13,
+      "expression": "x + 1/2 - 2/(x^2 + 1)",
+      "derivative": "1 + 4*x/(x^2 + 1)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 2.145030835796458,
+          "numeric": 2.1450308357964065,
+          "abs_error": 5.1514348342607263e-14,
+          "rel_error": 2.401566797219481e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 2.2426682519935963,
+          "numeric": 2.242668251993463,
+          "abs_error": 1.3322676295501878e-13,
+          "rel_error": 5.940547062035959e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 1.8718675633325614,
+          "numeric": 1.871867563332276,
+          "abs_error": 2.8532731732866523e-13,
+          "rel_error": 1.5242922251437781e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.8532731732866523e-13,
+      "max_rel_error": 1.5242922251437781e-13,
+      "passed": true
+    },
+    {
+      "index": 14,
+      "expression": "2^(2*x) + cosh(sin(x))",
+      "derivative": "2*2^(2*x)*ln(2) + cos(x)*sinh(sin(x))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 2.659895307303015,
+          "numeric": 2.6598953073031737,
+          "abs_error": 1.5853984791647235e-13,
+          "rel_error": 5.960379248054445e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 4.348405991152996,
+          "numeric": 4.348405991153093,
+          "abs_error": 9.681144774731365e-14,
+          "rel_error": 2.2263663499746395e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 7.080907394661438,
+          "numeric": 7.080907394659936,
+          "abs_error": 1.5019097077129118e-12,
+          "rel_error": 2.121069552251535e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.5019097077129118e-12,
+      "max_rel_error": 2.121069552251535e-13,
+      "passed": true
+    },
+    {
+      "index": 15,
+      "expression": "-x/2 + ln(x^2 + 1) + x/(x^2 + 3)",
+      "derivative": "-1/2 - 2*x^2/(x^2 + 3)^2 + 2*x/(x^2 + 1) + 1/(x^2 + 3)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.4418540384637805,
+          "numeric": 0.4418540384637365,
+          "abs_error": 4.4020342926387457e-14,
+          "rel_error": 4.4020342926387457e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.6501054815419254,
+          "numeric": 0.6501054815419338,
+          "abs_error": 8.43769498715119e-15,
+          "rel_error": 8.43769498715119e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.5867779284805489,
+          "numeric": 0.5867779284804696,
+          "abs_error": 7.926992395823618e-14,
+          "rel_error": 7.926992395823618e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 7.926992395823618e-14,
+      "max_rel_error": 7.926992395823618e-14,
+      "passed": true
+    },
+    {
+      "index": 16,
+      "expression": "2*x^2 - 2^x",
+      "derivative": "-2^x*ln(2) + 4*x",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.5842092791549577,
+          "numeric": 0.5842092791549711,
+          "abs_error": 1.3433698597964394e-14,
+          "rel_error": 1.3433698597964394e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.7703189900709306,
+          "numeric": 1.7703189900708367,
+          "abs_error": 9.392486788328824e-14,
+          "rel_error": 5.305533545653543e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 3.0029868125332224,
+          "numeric": 3.002986812533025,
+          "abs_error": 1.9761969838327786e-13,
+          "rel_error": 6.580771435908247e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.9761969838327786e-13,
+      "max_rel_error": 6.580771435908247e-14,
+      "passed": true
+    },
+    {
+      "index": 17,
+      "expression": "1 + sinh(x)/(2 + pi^2)",
+      "derivative": "cosh(x)/(2 + pi^2)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.09008172779138353,
+          "numeric": 0.09008172779139,
+          "abs_error": 6.467049118441537e-15,
+          "rel_error": 6.467049118441537e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.10771166044630989,
+          "numeric": 0.10771166044618462,
+          "abs_error": 1.252747905411411e-13,
+          "rel_error": 1.252747905411411e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.14401026525505797,
+          "numeric": 0.14401026525509134,
+          "abs_error": 3.3362201889985954e-14,
+          "rel_error": 3.3362201889985954e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.252747905411411e-13,
+      "max_rel_error": 1.252747905411411e-13,
+      "passed": true
+    },
+    {
+      "index": 18,
+      "expression": "sinh(3*x/2)",
+      "derivative": "3*cosh(3*x/2)/2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.7370099344778835,
+          "numeric": 1.737009934477914,
+          "abs_error": 3.042011087472929e-14,
+          "rel_error": 1.7512917036869186e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 2.4927917177564782,
+          "numeric": 2.4927917177567585,
+          "abs_error": 2.802202914153895e-13,
+          "rel_error": 1.1241223621665324e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 4.222683895680387,
+          "numeric": 4.222683895679657,
+          "abs_error": 7.300826609935029e-13,
+          "rel_error": 1.7289540941966892e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 7.300826609935029e-13,
+      "max_rel_error": 1.7289540941966892e-13,
+      "passed": true
+    },
+    {
+      "index": 19,
+      "expression": "exp(ln(x^2 + 3)/(x^2 + 1))",
+      "derivative": "exp(ln(x^2 + 3)/(x^2 + 1))*(-2*x*ln(x^2 + 3)/(x^2 + 1)^2 + 2*x/((x^2 + 1)*(x^2 + 3)))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -1.2219275232351139,
+          "numeric": -1.2219275232350162,
+          "abs_error": 9.769962616701378e-14,
+          "rel_error": 7.995533639208745e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -1.1723362799867938,
+          "numeric": -1.1723362799869272,
+          "abs_error": 1.3344880755994382e-13,
+          "rel_error": 1.1383150878980894e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.759977164482636,
+          "numeric": -0.7599771644826349,
+          "abs_error": 1.1102230246251565e-15,
+          "rel_error": 1.1102230246251565e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.3344880755994382e-13,
+      "max_rel_error": 1.1383150878980894e-13,
+      "passed": true
+    },
+    {
+      "index": 20,
+      "expression": "-1/(x^2 + 2)^2",
+      "derivative": "4*x/(x^2 + 2)^3",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.15167329380522943,
+          "numeric": 0.1516732938052311,
+          "abs_error": 1.6653345369377348e-15,
+          "rel_error": 1.6653345369377348e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.17969199048022344,
+          "numeric": 0.17969199048022827,
+          "abs_error": 4.829470157119431e-15,
+          "rel_error": 4.829470157119431e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.12845436591808296,
+          "numeric": 0.12845436591805962,
+          "abs_error": 2.3342439092743916e-14,
+          "rel_error": 2.3342439092743916e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.3342439092743916e-14,
+      "max_rel_error": 2.3342439092743916e-14,
+      "passed": true
+    },
+    {
+      "index": 21,
+      "expression": "x^2 + 3",
+      "derivative": "2*x",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.74,
+          "numeric": 0.740000000000085,
+          "abs_error": 8.504308368628699e-14,
+          "rel_error": 8.504308368628699e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.46,
+          "numeric": 1.4599999999998563,
+          "abs_error": 1.4366285938649526e-13,
+          "rel_error": 9.839921875787347e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 2.26,
+          "numeric": 2.2599999999994553,
+          "abs_error": 5.444533712761768e-13,
+          "rel_error": 2.4090857136114016e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 5.444533712761768e-13,
+      "max_rel_error": 2.4090857136114016e-13,
+      "passed": true
+    },
+    {
+      "index": 22,
+      "expression": "-x^2/((x^2 + 1)*(4*x^2 + 2))",
+      "derivative": "8*x^3/((x^2 + 1)*(4*x^2 + 2)^2) - (-2*x^3/(x^2 + 1)^2 + 2*x/(x^2 + 1))/(4*x^2 + 2)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.16980990206347363,
+          "numeric": -0.1698099020634714,
+          "abs_error": 2.220446049250313e-15,
+          "rel_error": 2.220446049250313e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.03145124036738613,
+          "numeric": -0.031451240367389624,
+          "abs_error": 3.497202527569243e-15,
+          "rel_error": 3.497202527569243e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.03902069383873392,
+          "numeric": 0.039020693838729054,
+          "abs_error": 4.864164626638967e-15,
+          "rel_error": 4.864164626638967e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.864164626638967e-15,
+      "max_rel_error": 4.864164626638967e-15,
+      "passed": true
+    },
+    {
+      "index": 23,
+      "expression": "sin(-cos(2/3) + 1/(x^2 + 3))",
+      "derivative": "-2*x*cos(-cos(2/3) + 1/(x^2 + 3))/(x^2 + 3)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.06714631542235244,
+          "numeric": -0.06714631542233133,
+          "abs_error": 2.110811525568579e-14,
+          "rel_error": 2.110811525568579e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.10249521178436381,
+          "numeric": -0.10249521178444043,
+          "abs_error": 7.661926648694362e-14,
+          "rel_error": 7.661926648694362e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.10519712112878497,
+          "numeric": -0.10519712112876081,
+          "abs_error": 2.416122857340497e-14,
+          "rel_error": 2.416122857340497e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 7.661926648694362e-14,
+      "max_rel_error": 7.661926648694362e-14,
+      "passed": true
+    },
+    {
+      "index": 24,
+      "expression": "-cos(cos(x))",
+      "derivative": "-sin(x)*sin(cos(x))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.29038049519527126,
+          "numeric": -0.2903804951952295,
+          "abs_error": 4.1744385725905886e-14,
+          "rel_error": 4.1744385725905886e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.4522043002950978,
+          "numeric": -0.45220430029506864,
+          "abs_error": 2.914335439641036e-14,
+          "rel_error": 2.914335439641036e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.37427503291287045,
+          "numeric": -0.374275032912727,
+          "abs_error": 1.4344081478157023e-13,
+          "rel_error": 1.4344081478157023e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.4344081478157023e-13,
+      "max_rel_error": 1.4344081478157023e-13,
+      "passed": true
+    },
+    {
+      "index": 25,
+      "expression": "cos(atan(x))",
+      "derivative": "-sin(atan(x))/(x^2 + 1)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.30522375036683463,
+          "numeric": -0.3052237503668722,
+          "abs_error": 3.758104938356155e-14,
+          "rel_error": 3.758104938356155e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.3846379433164796,
+          "numeric": -0.3846379433165295,
+          "abs_error": 4.9904524956900786e-14,
+          "rel_error": 4.9904524956900786e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.32889896577176153,
+          "numeric": -0.3288989657717206,
+          "abs_error": 4.091171845743702e-14,
+          "rel_error": 4.091171845743702e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.9904524956900786e-14,
+      "max_rel_error": 4.9904524956900786e-14,
+      "passed": true
+    },
+    {
+      "index": 26,
+      "expression": "2*x^2*sin(ln(2 + e^2))/(x^2 + 3)",
+      "derivative": "-4*x^3*sin(ln(2 + e^2))/(x^2 + 3)^2 + 4*x*sin(ln(2 + e^2))/(x^2 + 3)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.3540209463450263,
+          "numeric": 0.35402094634501324,
+          "abs_error": 1.304512053934559e-14,
+          "rel_error": 1.304512053934559e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.5506666227910827,
+          "numeric": 0.5506666227910763,
+          "abs_error": 6.439293542825908e-15,
+          "rel_error": 6.439293542825908e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.5816327262295932,
+          "numeric": 0.5816327262295611,
+          "abs_error": 3.2085445411667024e-14,
+          "rel_error": 3.2085445411667024e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 3.2085445411667024e-14,
+      "max_rel_error": 3.2085445411667024e-14,
+      "passed": true
+    },
+    {
+      "index": 27,
+      "expression": "-2*x^2 - ln(x^2 + 1) + pi/(x^2 + 2)",
+      "derivative": "-4*x - 2*x/(x^2 + 1) - 2*pi*x/(x^2 + 2)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -2.6400046152186465,
+          "numeric": -2.640004615218683,
+          "abs_error": 3.6415315207705135e-14,
+          "rel_error": 1.3793655889002564e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -4.5873782164044545,
+          "numeric": -4.587378216404487,
+          "abs_error": 3.2862601528904634e-14,
+          "rel_error": 7.163700043608309e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -6.1737762423281515,
+          "numeric": -6.173776242327224,
+          "abs_error": 9.272582701669307e-13,
+          "rel_error": 1.501930477832249e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 9.272582701669307e-13,
+      "max_rel_error": 1.501930477832249e-13,
+      "passed": true
+    },
+    {
+      "index": 28,
+      "expression": "x + sinh(x)",
+      "derivative": "cosh(x) + 1",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 2.0692344726503396,
+          "numeric": 2.0692344726502965,
+          "abs_error": 4.3076653355456074e-14,
+          "rel_error": 2.081767625893172e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 2.2784947988821624,
+          "numeric": 2.2784947988822934,
+          "abs_error": 1.3100631690576847e-13,
+          "rel_error": 5.749686897246072e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 2.709344878273482,
+          "numeric": 2.709344878273322,
+          "abs_error": 1.603162047558726e-13,
+          "rel_error": 5.917157540240258e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.603162047558726e-13,
+      "max_rel_error": 5.917157540240258e-14,
+      "passed": true
+    },
+    {
+      "index": 29,
+      "expression": "sqrt(1 + pi^2) + 4/(5*(x^2 + 1))",
+      "derivative": "-40*x/(5*x^2 + 5)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.45801233431858335,
+          "numeric": -0.45801233431851257,
+          "abs_error": 7.077671781985373e-14,
+          "rel_error": 7.077671781985373e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.4970673007974386,
+          "numeric": -0.4970673007973319,
+          "abs_error": 1.0669243266647754e-13,
+          "rel_error": 1.0669243266647754e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.34874702533302443,
+          "numeric": -0.3487470253330158,
+          "abs_error": 8.604228440844963e-15,
+          "rel_error": 8.604228440844963e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.0669243266647754e-13,
+      "max_rel_error": 1.0669243266647754e-13,
+      "passed": true
+    },
+    {
+      "index": 30,
+      "expression": "1/(1 + 1/(x^2 + 3)^2)^2",
+      "derivative": "8*x/((1 + 1/(x^2 + 3)^2)^3*(x^2 + 3)^3)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.07172802399289492,
+          "numeric": 0.0717280239928237,
+          "abs_error": 7.122080702970379e-14,
+          "rel_error": 7.122080702970379e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.10510021330147477,
+          "numeric": 0.10510021330144621,
+          "abs_error": 2.856048730848215e-14,
+          "rel_error": 2.856048730848215e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.09849915262825742,
+          "numeric": 0.0984991526283199,
+          "abs_error": 6.247780071078068e-14,
+          "rel_error": 6.247780071078068e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 7.122080702970379e-14,
+      "max_rel_error": 7.122080702970379e-14,
+      "passed": true
+    },
+    {
+      "index": 31,
+      "expression": "exp(x/(x^2 + 2))",
+      "derivative": "exp(x/(x^2 + 2))*(-2*x^2/(x^2 + 2)^2 + 1/(x^2 + 2))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.4851376683091509,
+          "numeric": 0.485137668309175,
+          "abs_error": 2.4091839634365897e-14,
+          "rel_error": 2.4091839634365897e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.30506362236088863,
+          "numeric": 0.30506362236073936,
+          "abs_error": 1.492694856608523e-13,
+          "rel_error": 1.492694856608523e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.09506776254699542,
+          "numeric": 0.09506776254693354,
+          "abs_error": 6.188105583504466e-14,
+          "rel_error": 6.188105583504466e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.492694856608523e-13,
+      "max_rel_error": 1.492694856608523e-13,
+      "passed": true
+    },
+    {
+      "index": 32,
+      "expression": "sqrt(13/9)/(x^8 + 2)",
+      "derivative": "-8*sqrt(13/9)*x^7/(x^8 + 2)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.0022810770438785447,
+          "numeric": -0.002281077043874023,
+          "abs_error": 4.521556740133548e-15,
+          "rel_error": 4.521556740133548e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.24536015295083688,
+          "numeric": -0.24536015295086433,
+          "abs_error": 2.7450264283856995e-14,
+          "rel_error": 2.7450264283856995e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -1.0423359543734179,
+          "numeric": -1.0423359543732247,
+          "abs_error": 1.9317880628477724e-13,
+          "rel_error": 1.8533257485193755e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.9317880628477724e-13,
+      "max_rel_error": 1.8533257485193755e-13,
+      "passed": true
+    },
+    {
+      "index": 33,
+      "expression": "x^4 - x + sin(x)",
+      "derivative": "4*x^3 + cos(x) - 1",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.13493934560603438,
+          "numeric": 0.13493934560604945,
+          "abs_error": 1.50712775592865e-14,
+          "rel_error": 1.50712775592865e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.30124240234487,
+          "numeric": 1.3012424023448268,
+          "abs_error": 4.3298697960381105e-14,
+          "rel_error": 3.327489012220614e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 5.198247807930156,
+          "numeric": 5.19824780792924,
+          "abs_error": 9.157119507108291e-13,
+          "rel_error": 1.7615781019786518e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 9.157119507108291e-13,
+      "max_rel_error": 1.7615781019786518e-13,
+      "passed": true
+    },
+    {
+      "index": 34,
+      "expression": "-2^(x - pi)",
+      "derivative": "-2^(x - pi)*ln(2)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.10150628572647842,
+          "numeric": -0.1015062857264845,
+          "abs_error": 6.078471059822732e-15,
+          "rel_error": 6.078471059822732e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.13027579586678217,
+          "numeric": -0.13027579586675103,
+          "abs_error": 3.114175584073564e-14,
+          "rel_error": 3.114175584073564e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.17189994322845378,
+          "numeric": -0.1718999432284209,
+          "abs_error": 3.289035710452026e-14,
+          "rel_error": 3.289035710452026e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 3.289035710452026e-14,
+      "max_rel_error": 3.289035710452026e-14,
+      "passed": true
+    },
+    {
+      "index": 35,
+      "expression": "atan(exp(x)^4)",
+      "derivative": "4*exp(x)^4/(exp(x)^8 + 1)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.865691554571768,
+          "numeric": 0.8656915545717483,
+          "abs_error": 1.9761969838327786e-14,
+          "rel_error": 1.9761969838327786e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.2151090308831939,
+          "numeric": 0.21510903088316616,
+          "abs_error": 2.7755575615628914e-14,
+          "rel_error": 2.7755575615628914e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.04355093080392403,
+          "numeric": 0.043550930803755904,
+          "abs_error": 1.6812939929167214e-13,
+          "rel_error": 1.6812939929167214e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.6812939929167214e-13,
+      "max_rel_error": 1.6812939929167214e-13,
+      "passed": true
+    },
+    {
+      "index": 36,
+      "expression": "-2*x^3/3 + x^2/(x^2 + 2)",
+      "derivative": "-2*x^2 - 2*x^3/(x^2 + 2)^2 + 2*x/(x^2 + 2)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.05031066153239466,
+          "numeric": 0.050310661532391186,
+          "abs_error": 3.4763858458575214e-15,
+          "rel_error": 3.4763858458575214e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.6106581573126421,
+          "numeric": -0.6106581573126647,
+          "abs_error": 2.2648549702353193e-14,
+          "rel_error": 2.2648549702353193e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -2.1328678883230334,
+          "numeric": -2.1328678883225716,
+          "abs_error": 4.618527782440651e-13,
+          "rel_error": 2.1654073408512737e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.618527782440651e-13,
+      "max_rel_error": 2.1654073408512737e-13,
+      "passed": true
+    },
+    {
+      "index": 37,
+      "expression": "3^(x - 3) + x + sinh(x) - 3",
+      "derivative": "3^(x - 3)*ln(3) + cosh(x) + 1",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 2.1303308630437625,
+          "numeric": 2.130330863043585,
+          "abs_error": 1.7763568394002505e-13,
+          "rel_error": 8.338408226702575e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 2.369230709965513,
+          "numeric": 2.369230709965589,
+          "abs_error": 7.593925488436071e-14,
+          "rel_error": 3.205228370750929e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 2.8501530002833575,
+          "numeric": 2.850153000282902,
+          "abs_error": 4.556355293061642e-13,
+          "rel_error": 1.5986353338254672e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.556355293061642e-13,
+      "max_rel_error": 1.5986353338254672e-13,
+      "passed": true
+    },
+    {
+      "index": 38,
+      "expression": "(x + 1 + e)^2",
+      "derivative": "2*x + 2 + 2*e",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 8.176563656918091,
+          "numeric": 8.176563656917097,
+          "abs_error": 9.947598300641403e-13,
+          "rel_error": 1.2165988938672127e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 8.89656365691809,
+          "numeric": 8.896563656911974,
+          "abs_error": 6.115996598055062e-12,
+          "rel_error": 6.874560598798368e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 9.69656365691809,
+          "numeric": 9.69656365691531,
+          "abs_error": 2.779998453661392e-12,
+          "rel_error": 2.866993454612119e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 6.115996598055062e-12,
+      "max_rel_error": 6.874560598798368e-13,
+      "passed": true
+    },
+    {
+      "index": 39,
+      "expression": "sqrt(atan(x)^2 + 1)",
+      "derivative": "atan(x)/((x^2 + 1)*sqrt(atan(x)^2 + 1))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.2938039736471839,
+          "numeric": 0.29380397364710664,
+          "abs_error": 7.72715225139109e-14,
+          "rel_error": 7.72715225139109e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.3479597251481421,
+          "numeric": 0.34795972514826073,
+          "abs_error": 1.1862733018119798e-13,
+          "rel_error": 1.1862733018119798e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.28373310173717303,
+          "numeric": 0.28373310173696603,
+          "abs_error": 2.0700108294136044e-13,
+          "rel_error": 2.0700108294136044e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.0700108294136044e-13,
+      "max_rel_error": 2.0700108294136044e-13,
+      "passed": true
+    },
+    {
+      "index": 40,
+      "expression": "e^(cosh(x))*(-2*x + 2)",
+      "derivative": "e^(cosh(x))*sinh(x)*(-2*x + 2) - 2*e^(cosh(x))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -4.436986905685929,
+          "numeric": -4.436986905685873,
+          "abs_error": 5.595524044110789e-14,
+          "rel_error": 1.2611089829767613e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -5.637669865559309,
+          "numeric": -5.637669865559203,
+          "abs_error": 1.0658141036401503e-13,
+          "rel_error": 1.8905223772524177e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -13.042240424639967,
+          "numeric": -13.042240424637805,
+          "abs_error": 2.161826273550105e-12,
+          "rel_error": 1.6575574465456783e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.161826273550105e-12,
+      "max_rel_error": 1.6575574465456783e-13,
+      "passed": true
+    },
+    {
+      "index": 41,
+      "expression": "-sin(e) + sin(x) + tan(x)",
+      "derivative": "cos(x) + 1/cos(x)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 2.0827651777757055,
+          "numeric": 2.082765177775719,
+          "abs_error": 1.3322676295501878e-14,
+          "rel_error": 6.3966290764135876e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 2.5460517864963035,
+          "numeric": 2.546051786496282,
+          "abs_error": 2.1316282072803006e-14,
+          "rel_error": 8.372289277798614e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 5.92000048171173,
+          "numeric": 5.920000481710567,
+          "abs_error": 1.162625551387464e-12,
+          "rel_error": 1.9638943526762995e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.162625551387464e-12,
+      "max_rel_error": 1.9638943526762995e-13,
+      "passed": true
+    },
+    {
+      "index": 42,
+      "expression": "x^2*cos(2*x)*tanh(x)",
+      "derivative": "tanh(x)*(-2*x^2*sin(2*x) + 2*x*cos(2*x)) + x^2*cos(2*x)/cosh(x)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.21651868335594843,
+          "numeric": 0.21651868335595073,
+          "abs_error": 2.3037127760972e-15,
+          "rel_error": 2.3037127760972e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.523360392502511,
+          "numeric": -0.5233603925025158,
+          "abs_error": 4.773959005888173e-15,
+          "rel_error": 4.773959005888173e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -3.0419331681301793,
+          "numeric": -3.0419331681295327,
+          "abs_error": 6.465938895416912e-13,
+          "rel_error": 2.1256018913102572e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 6.465938895416912e-13,
+      "max_rel_error": 2.1256018913102572e-13,
+      "passed": true
+    },
+    {
+      "index": 43,
+      "expression": "cos(atan(x^2))",
+      "derivative": "-2*x*sin(atan(x^2))/(x^4 + 1)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.09852333410363995,
+          "numeric": -0.09852333410368921,
+          "abs_error": 4.926614671774132e-14,
+          "rel_error": 4.926614671774132e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.534761293164924,
+          "numeric": -0.5347612931649041,
+          "abs_error": 1.9984014443252818e-14,
+          "rel_error": 1.9984014443252818e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.6764168263036745,
+          "numeric": -0.6764168263035457,
+          "abs_error": 1.2878587085651816e-13,
+          "rel_error": 1.2878587085651816e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.2878587085651816e-13,
+      "max_rel_error": 1.2878587085651816e-13,
+      "passed": true
+    },
+    {
+      "index": 44,
+      "expression": "x^2 + e",
+      "derivative": "2*x",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.74,
+          "numeric": 0.7400000000001232,
+          "abs_error": 1.2323475573339238e-13,
+          "rel_error": 1.2323475573339238e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.46,
+          "numeric": 1.4599999999999442,
+          "abs_error": 5.573319583618286e-14,
+          "rel_error": 3.81734218056047e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 2.26,
+          "numeric": 2.259999999999808,
+          "abs_error": 1.9184653865522705e-13,
+          "rel_error": 8.488784896248985e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.9184653865522705e-13,
+      "max_rel_error": 1.2323475573339238e-13,
+      "passed": true
+    },
+    {
+      "index": 45,
+      "expression": "-sin(-e) + 3^e/(x^2 + 1)",
+      "derivative": "-2*3^e*x/(x^2 + 1)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -11.343242676344659,
+          "numeric": -11.34324267634191,
+          "abs_error": 2.7480240305521875e-12,
+          "rel_error": 2.422608868523065e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -12.310487288097871,
+          "numeric": -12.310487288098518,
+          "abs_error": 6.465938895416912e-13,
+          "rel_error": 5.2523825776320206e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -8.637151981706596,
+          "numeric": -8.637151981704985,
+          "abs_error": 1.6111556533360272e-12,
+          "rel_error": 1.8653783755900545e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.7480240305521875e-12,
+      "max_rel_error": 2.422608868523065e-13,
+      "passed": true
+    },
+    {
+      "index": 46,
+      "expression": "-cos(-x + e)",
+      "derivative": "-sin(-x + e)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.7126796836319925,
+          "numeric": -0.7126796836319218,
+          "abs_error": 7.072120666862247e-14,
+          "rel_error": 7.072120666862247e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.9141113656194356,
+          "numeric": -0.914111365619293,
+          "abs_error": 1.4266365866433262e-13,
+          "rel_error": 1.4266365866433262e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.9998471325106801,
+          "numeric": -0.9998471325105233,
+          "abs_error": 1.5687451337953462e-13,
+          "rel_error": 1.5687451337953462e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.5687451337953462e-13,
+      "max_rel_error": 1.5687451337953462e-13,
+      "passed": true
+    },
+    {
+      "index": 47,
+      "expression": "-3^(-3*x/2)",
+      "derivative": "3*3^(-3*x/2)*ln(3)/2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.8956398638386036,
+          "numeric": 0.8956398638386335,
+          "abs_error": 2.986499936241671e-14,
+          "rel_error": 2.986499936241671e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.49486636608478596,
+          "numeric": 0.4948663660848018,
+          "abs_error": 1.582067810090848e-14,
+          "rel_error": 1.582067810090848e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.25598539329608444,
+          "numeric": 0.2559853932960405,
+          "abs_error": 4.39648317751562e-14,
+          "rel_error": 4.39648317751562e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.39648317751562e-14,
+      "max_rel_error": 4.39648317751562e-14,
+      "passed": true
+    },
+    {
+      "index": 48,
+      "expression": "9*x^2",
+      "derivative": "18*x",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 6.66,
+          "numeric": 6.659999999999758,
+          "abs_error": 2.424727085781342e-13,
+          "rel_error": 3.6407313600320445e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 13.14,
+          "numeric": 13.140000000000173,
+          "abs_error": 1.723066134218243e-13,
+          "rel_error": 1.3113136485678998e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 20.339999999999996,
+          "numeric": 20.339999999998778,
+          "abs_error": 1.2185807918285718e-12,
+          "rel_error": 5.991056007023462e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.2185807918285718e-12,
+      "max_rel_error": 5.991056007023462e-14,
+      "passed": true
+    },
+    {
+      "index": 49,
+      "expression": "8*e^3*atan(x + pi)",
+      "derivative": "8*e^3/((x + pi)^2 + 1)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 12.053175662869531,
+          "numeric": 12.053175662868496,
+          "abs_error": 1.035616037370346e-12,
+          "rel_error": 8.592059606005893e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 10.049533257591435,
+          "numeric": 10.049533257588825,
+          "abs_error": 2.609468197078968e-12,
+          "rel_error": 2.5966063599100697e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 8.348752431623968,
+          "numeric": 8.348752431621639,
+          "abs_error": 2.3288038164537284e-12,
+          "rel_error": 2.7894033695771456e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.609468197078968e-12,
+      "max_rel_error": 2.7894033695771456e-13,
+      "passed": true
+    },
+    {
+      "index": 50,
+      "expression": "tanh(cos(x/(2 + e^2)))",
+      "derivative": "-sin(x/(2 + e^2))/(cosh(cos(x/(2 + e^2)))^2*(2 + e^2))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.0017643375420698664,
+          "numeric": -0.001764337542037617,
+          "abs_error": 3.224937678014683e-14,
+          "rel_error": 3.224937678014683e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.003490284887978243,
+          "numeric": -0.003490284887917706,
+          "abs_error": 6.053707882203163e-14,
+          "rel_error": 6.053707882203163e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.005429801633612579,
+          "numeric": -0.005429801633591302,
+          "abs_error": 2.127638343285554e-14,
+          "rel_error": 2.127638343285554e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 6.053707882203163e-14,
+      "max_rel_error": 6.053707882203163e-14,
+      "passed": true
+    },
+    {
+      "index": 51,
+      "expression": "3^(tan(x - 2))",
+      "derivative": "3^(tan(x - 2))*ln(3)/cos(x - 2)^2",
+      "points": [
+        {
+          "x": 0.73,
+          "symbolic": 0.36255450760399394,
+          "numeric": 0.36255450760394015,
+          "abs_error": 5.3790305543088834e-14,
+          "rel_error": 5.3790305543088834e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.718480441408739,
+          "numeric": 0.7184804414086458,
+          "abs_error": 9.325873406851315e-14,
+          "rel_error": 9.325873406851315e-14,
+          "passed": true
+        },
+        {
+          "x": -0.41,
+          "symbolic": 5.320141363963845,
+          "numeric": 5.320141363964402,
+          "abs_error": 5.568878691519785e-13,
+          "rel_error": 1.0467538944059245e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 5.568878691519785e-13,
+      "max_rel_error": 1.0467538944059245e-13,
+      "passed": true
+    },
+    {
+      "index": 52,
+      "expression": "3^(e*x)*(atan(x) + e/(x^2 + 3))",
+      "derivative": "3^(e*x)*e*ln(3)*(atan(x) + e/(x^2 + 3)) + 3^(e*x)*(-2*e*x/(x^2 + 3)^2 + 1/(x^2 + 1))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 13.046179815849813,
+          "numeric": 13.046179815849666,
+          "abs_error": 1.474376176702208e-13,
+          "rel_error": 1.1301209990306797e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 39.94438133342716,
+          "numeric": 39.94438133342971,
+          "abs_error": 2.5508484213787597e-12,
+          "rel_error": 6.386000574363479e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 132.29536211509438,
+          "numeric": 132.2953621150793,
+          "abs_error": 1.5063505998114124e-11,
+          "rel_error": 1.1386269146010703e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.5063505998114124e-11,
+      "max_rel_error": 1.1386269146010703e-13,
+      "passed": true
+    },
+    {
+      "index": 53,
+      "expression": "ln((x - 2)^2 + 3)",
+      "derivative": "(2*x - 4)/((x - 2)^2 + 3)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.5762873658717671,
+          "numeric": -0.5762873658718316,
+          "abs_error": 6.45039577307216e-14,
+          "rel_error": 6.45039577307216e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.5506297556851438,
+          "numeric": -0.5506297556850935,
+          "abs_error": 5.029310301551959e-14,
+          "rel_error": 5.029310301551959e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.46314780803321887,
+          "numeric": -0.46314780803321826,
+          "abs_error": 6.106226635438361e-16,
+          "rel_error": 6.106226635438361e-16,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 6.45039577307216e-14,
+      "max_rel_error": 6.45039577307216e-14,
+      "passed": true
+    },
+    {
+      "index": 54,
+      "expression": "sin(-3*x)/(1 + x^2/(1 + pi^2)^2)",
+      "derivative": "-3*cos(-3*x)/(1 + x^2/(1 + pi^2)^2) - 2*x*sin(-3*x)/((1 + pi^2)^2*(1 + x^2/(1 + pi^2)^2)^2)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -1.3268435690414337,
+          "numeric": -1.3268435690414828,
+          "abs_error": 4.907185768843192e-14,
+          "rel_error": 3.698390589018842e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.7433153930939682,
+          "numeric": 1.7433153930938667,
+          "abs_error": 1.0147438445073931e-13,
+          "rel_error": 5.820770289341995e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 2.8722211772719306,
+          "numeric": 2.872221177271419,
+          "abs_error": 5.115907697472721e-13,
+          "rel_error": 1.7811677380402405e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 5.115907697472721e-13,
+      "max_rel_error": 1.7811677380402405e-13,
+      "passed": true
+    },
+    {
+      "index": 55,
+      "expression": "cos(x)^3/(x^2 + 1)^6",
+      "derivative": "-12*x*cos(x)^3/(x^2 + 1)^7 - 3*cos(x)^2*sin(x)/(x^2 + 1)^6",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -1.9023452861539067,
+          "numeric": -1.902345286153785,
+          "abs_error": 1.2168044349891716e-13,
+          "rel_error": 6.396338476750785e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.2678796206222672,
+          "numeric": -0.26787962062226944,
+          "abs_error": 2.220446049250313e-15,
+          "rel_error": 2.220446049250313e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.006864451890159105,
+          "numeric": -0.0068644518901580095,
+          "abs_error": 1.0954778750793537e-15,
+          "rel_error": 1.0954778750793537e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.2168044349891716e-13,
+      "max_rel_error": 6.396338476750785e-14,
+      "passed": true
+    },
+    {
+      "index": 56,
+      "expression": "-x/((3^(2*e) + 1)*(x^2 + 1))",
+      "derivative": "2*x^2/((3^(2*e) + 1)*(x^2 + 1)^2) - 1/((3^(2*e) + 1)*(x^2 + 1))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.0016967255051257139,
+          "numeric": -0.0016967255051257121,
+          "abs_error": 1.734723475976807e-18,
+          "rel_error": 1.734723475976807e-18,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.0005050998312287542,
+          "numeric": -0.0005050998312288431,
+          "abs_error": 8.890457814381136e-17,
+          "rel_error": 8.890457814381136e-17,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.0001357156859516295,
+          "numeric": 0.000135715685951551,
+          "abs_error": 7.849623728795052e-17,
+          "rel_error": 7.849623728795052e-17,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 8.890457814381136e-17,
+      "max_rel_error": 8.890457814381136e-17,
+      "passed": true
+    },
+    {
+      "index": 57,
+      "expression": "cos(-cos(x) - 8/3)",
+      "derivative": "-sin(x)*sin(-cos(x) - 8/3)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.15969591694590493,
+          "numeric": -0.15969591694586904,
+          "abs_error": 3.5887959271008185e-14,
+          "rel_error": 3.5887959271008185e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.17803474930159496,
+          "numeric": -0.17803474930168436,
+          "abs_error": 8.940070905794073e-14,
+          "rel_error": 8.940070905794073e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.04363557359657852,
+          "numeric": 0.04363557359655317,
+          "abs_error": 2.5347779430973105e-14,
+          "rel_error": 2.5347779430973105e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 8.940070905794073e-14,
+      "max_rel_error": 8.940070905794073e-14,
+      "passed": true
+    },
+    {
+      "index": 58,
+      "expression": "sin(sin(-3/2))*(x^2 + exp(x))",
+      "derivative": "sin(sin(-3/2))*(2*x + exp(x))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -1.8379484066755147,
+          "numeric": -1.8379484066755412,
+          "abs_error": 2.6423307986078726e-14,
+          "rel_error": 1.4376523241951543e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -2.9698738260097635,
+          "numeric": -2.9698738260096036,
+          "abs_error": 1.5987211554602254e-13,
+          "rel_error": 5.383128203827504e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -4.499366726260992,
+          "numeric": -4.499366726260047,
+          "abs_error": 9.450218385609332e-13,
+          "rel_error": 2.100344106305497e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 9.450218385609332e-13,
+      "max_rel_error": 2.100344106305497e-13,
+      "passed": true
+    },
+    {
+      "index": 59,
+      "expression": "-cos(3) + 4*x/(21*(x^2 + 1))",
+      "derivative": "-168*x^2/(21*x^2 + 21)^2 + 4/(21*x^2 + 21)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.12719126311144444,
+          "numeric": 0.12719126311139312,
+          "abs_error": 5.132005931329786e-14,
+          "rel_error": 5.132005931329786e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.037863688226106265,
+          "numeric": 0.0378636882261554,
+          "abs_error": 4.9134307733567084e-14,
+          "rel_error": 4.9134307733567084e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.010173625296535455,
+          "numeric": -0.010173625296553782,
+          "abs_error": 1.8327353523694967e-14,
+          "rel_error": 1.8327353523694967e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 5.132005931329786e-14,
+      "max_rel_error": 5.132005931329786e-14,
+      "passed": true
+    },
+    {
+      "index": 60,
+      "expression": "e*pi*sin(x^4)",
+      "derivative": "4*e*pi*x^3*cos(x^4)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.7299487653781154,
+          "numeric": 1.7299487653781183,
+          "abs_error": 2.886579864025407e-15,
+          "rel_error": 1.6685926900236734e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 12.756170019229355,
+          "numeric": 12.756170019229002,
+          "abs_error": 3.5349501104064984e-13,
+          "rel_error": 2.771168857954793e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -2.939618070196507,
+          "numeric": -2.939618070195212,
+          "abs_error": 1.2949641359227826e-12,
+          "rel_error": 4.4052121908347674e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.2949641359227826e-12,
+      "max_rel_error": 4.4052121908347674e-13,
+      "passed": true
+    },
+    {
+      "index": 61,
+      "expression": "x/2 + tanh(x + pi)",
+      "derivative": "1/2 + 1/cosh(x + pi)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.5035575893281408,
+          "numeric": 0.503557589328134,
+          "abs_error": 6.772360450213455e-15,
+          "rel_error": 6.772360450213455e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.5017332480695528,
+          "numeric": 0.5017332480695765,
+          "abs_error": 2.375877272697835e-14,
+          "rel_error": 2.375877272697835e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.5007791705159699,
+          "numeric": 0.5007791705159463,
+          "abs_error": 2.353672812205332e-14,
+          "rel_error": 2.353672812205332e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.375877272697835e-14,
+      "max_rel_error": 2.375877272697835e-14,
+      "passed": true
+    },
+    {
+      "index": 62,
+      "expression": "cos((x - 3)/(x^2 + 3))",
+      "derivative": "-sin((x - 3)/(x^2 + 3))*(-2*x*(x - 3)/(x^2 + 3)^2 + 1/(x^2 + 3))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.3841090164758141,
+          "numeric": 0.3841090164759195,
+          "abs_error": 1.0541567618815861e-13,
+          "rel_error": 1.0541567618815861e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.3287254125856349,
+          "numeric": 0.32872541258563204,
+          "abs_error": 2.886579864025407e-15,
+          "rel_error": 2.886579864025407e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.19683613407939704,
+          "numeric": 0.19683613407939318,
+          "abs_error": 3.858025010572419e-15,
+          "rel_error": 3.858025010572419e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.0541567618815861e-13,
+      "max_rel_error": 1.0541567618815861e-13,
+      "passed": true
+    },
+    {
+      "index": 63,
+      "expression": "(pi*x + sin(1/2))^4",
+      "derivative": "4*pi*(pi*x + sin(1/2))^3",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 55.61377545034511,
+          "numeric": 55.61377545034351,
+          "abs_error": 1.5987211554602254e-12,
+          "rel_error": 2.874685529824616e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 267.89212310206125,
+          "numeric": 267.8921231020628,
+          "abs_error": 1.5347723092418164e-12,
+          "rel_error": 5.729068445424548e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 822.127490675586,
+          "numeric": 822.1274906753505,
+          "abs_error": 2.355591277591884e-10,
+          "rel_error": 2.865238426288566e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.355591277591884e-10,
+      "max_rel_error": 2.865238426288566e-13,
+      "passed": true
+    },
+    {
+      "index": 64,
+      "expression": "cos(x^2/(x^2 + 1))",
+      "derivative": "-sin(x^2/(x^2 + 1))*(-2*x^3/(x^2 + 1)^2 + 2*x/(x^2 + 1))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.06877305698588607,
+          "numeric": -0.06877305698583308,
+          "abs_error": 5.2985393850235596e-14,
+          "rel_error": 5.2985393850235596e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.2116770772528263,
+          "numeric": -0.21167707725284324,
+          "abs_error": 1.6930901125533637e-14,
+          "rel_error": 1.6930901125533637e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.2318597592852239,
+          "numeric": -0.23185975928528493,
+          "abs_error": 6.103451077876798e-14,
+          "rel_error": 6.103451077876798e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 6.103451077876798e-14,
+      "max_rel_error": 6.103451077876798e-14,
+      "passed": true
+    },
+    {
+      "index": 65,
+      "expression": "sinh(e^x)/(x^4 + 1)",
+      "derivative": "-4*x^3*sinh(e^x)/(x^4 + 1)^2 + e^x*cosh(e^x)/(x^4 + 1)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 2.797111325785455,
+          "numeric": 2.7971113257855205,
+          "abs_error": 6.52811138479592e-14,
+          "rel_error": 2.333876140222132e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 2.838047129169902,
+          "numeric": 2.8380471291697518,
+          "abs_error": 1.5010215292932116e-13,
+          "rel_error": 5.2889239007537e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 3.832913386815351,
+          "numeric": 3.8329133868149463,
+          "abs_error": 4.0456527017340704e-13,
+          "rel_error": 1.0555032930434877e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.0456527017340704e-13,
+      "max_rel_error": 1.0555032930434877e-13,
+      "passed": true
+    },
+    {
+      "index": 66,
+      "expression": "sqrt(4*x^2 + 2)",
+      "derivative": "4*x/sqrt(4*x^2 + 2)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.9272484057163946,
+          "numeric": 0.9272484057162867,
+          "abs_error": 1.078026556911027e-13,
+          "rel_error": 1.078026556911027e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.4365598261094712,
+          "numeric": 1.4365598261095316,
+          "abs_error": 6.039613253960852e-14,
+          "rel_error": 4.204219792444869e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 1.6954186081472093,
+          "numeric": 1.695418608147096,
+          "abs_error": 1.1324274851176597e-13,
+          "rel_error": 6.679338540203952e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.1324274851176597e-13,
+      "max_rel_error": 1.078026556911027e-13,
+      "passed": true
+    },
+    {
+      "index": 67,
+      "expression": "x - 21/11 - e",
+      "derivative": "1",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.0,
+          "numeric": 0.9999999999998972,
+          "abs_error": 1.028066520802895e-13,
+          "rel_error": 1.028066520802895e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.0,
+          "numeric": 0.9999999999999749,
+          "abs_error": 2.5091040356528538e-14,
+          "rel_error": 2.5091040356528538e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 1.0,
+          "numeric": 0.9999999999997146,
+          "abs_error": 2.8543833963112775e-13,
+          "rel_error": 2.8543833963112775e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.8543833963112775e-13,
+      "max_rel_error": 2.8543833963112775e-13,
+      "passed": true
+    },
+    {
+      "index": 68,
+      "expression": "atan(2*x/3)*cosh(2*x)",
+      "derivative": "2*atan(2*x/3)*sinh(2*x) + 2*cosh(2*x)/(3*(4*x^2/9 + 1))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.1999850855122647,
+          "numeric": 1.199985085512271,
+          "abs_error": 6.217248937900877e-15,
+          "rel_error": 5.181105176192042e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 3.0681452292602263,
+          "numeric": 3.068145229260227,
+          "abs_error": 8.881784197001252e-16,
+          "rel_error": 2.8948382600333347e-16,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 8.179814820807113,
+          "numeric": 8.179814820805879,
+          "abs_error": 1.234568003383174e-12,
+          "rel_error": 1.5092860051584366e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.234568003383174e-12,
+      "max_rel_error": 1.5092860051584366e-13,
+      "passed": true
+    },
+    {
+      "index": 69,
+      "expression": "x^2*(sin(x) + x/(x^2 + 1))/(x^2 + 2)",
+      "derivative": "-2*x^3*(sin(x) + x/(x^2 + 1))/(x^2 + 2)^2 + (x^2*(cos(x) - 2*x^2/(x^2 + 1)^2 + 1/(x^2 + 1)) + 2*x*(sin(x) + x/(x^2 + 1)))/(x^2 + 2)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.32519290795547035,
+          "numeric": 0.3251929079554678,
+          "abs_error": 2.55351295663786e-15,
+          "rel_error": 2.55351295663786e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.7188692898470969,
+          "numeric": 0.7188692898471183,
+          "abs_error": 2.142730437526552e-14,
+          "rel_error": 2.142730437526552e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.735042590350113,
+          "numeric": 0.7350425903501104,
+          "abs_error": 2.55351295663786e-15,
+          "rel_error": 2.55351295663786e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.142730437526552e-14,
+      "max_rel_error": 2.142730437526552e-14,
+      "passed": true
+    },
+    {
+      "index": 70,
+      "expression": "1/(3*(x^2 + 1)^2)",
+      "derivative": "-4*x/(3*(x^2 + 1)^3)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.33571725329007485,
+          "numeric": -0.335717253290069,
+          "abs_error": 5.828670879282072e-15,
+          "rel_error": 5.828670879282072e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.27022163915750025,
+          "numeric": -0.27022163915751746,
+          "abs_error": 1.7208456881689926e-14,
+          "rel_error": 1.7208456881689926e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.12763956305101404,
+          "numeric": -0.12763956305098764,
+          "abs_error": 2.6395552410463097e-14,
+          "rel_error": 2.6395552410463097e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.6395552410463097e-14,
+      "max_rel_error": 2.6395552410463097e-14,
+      "passed": true
+    },
+    {
+      "index": 71,
+      "expression": "(x + pi)^5",
+      "derivative": "5*(x + pi)^4",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 760.3026977831505,
+          "numeric": 760.3026977833212,
+          "abs_error": 1.7064394342014566e-10,
+          "rel_error": 2.244421122240678e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1123.3850312990357,
+          "numeric": 1123.3850312987913,
+          "abs_error": 2.4442670110147446e-10,
+          "rel_error": 2.175805216300858e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 1664.674504289053,
+          "numeric": 1664.6745042899909,
+          "abs_error": 9.379164112033322e-10,
+          "rel_error": 5.634233051483948e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 9.379164112033322e-10,
+      "max_rel_error": 5.634233051483948e-13,
+      "passed": true
+    },
+    {
+      "index": 72,
+      "expression": "exp(9*atan(x)/31)",
+      "derivative": "9*exp(9*atan(x)/31)/(31*(x^2 + 1))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.2830353734426369,
+          "numeric": 0.2830353734424985,
+          "abs_error": 1.3838930001952576e-13,
+          "rel_error": 1.3838930001952576e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.22744358904803413,
+          "numeric": 0.22744358904797832,
+          "abs_error": 5.5816462563029745e-14,
+          "rel_error": 5.5816462563029745e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.16302341991368718,
+          "numeric": 0.16302341991361605,
+          "abs_error": 7.11375403028569e-14,
+          "rel_error": 7.11375403028569e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.3838930001952576e-13,
+      "max_rel_error": 1.3838930001952576e-13,
+      "passed": true
+    },
+    {
+      "index": 73,
+      "expression": "e^(x - 3/2)/2",
+      "derivative": "e^(x - 3/2)/2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.1615166282111265,
+          "numeric": 0.16151662821111737,
+          "abs_error": 9.131584377541913e-15,
+          "rel_error": 9.131584377541913e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.23150653415561404,
+          "numeric": 0.23150653415560069,
+          "abs_error": 1.3350431871117507e-14,
+          "rel_error": 1.3350431871117507e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.3453671653186773,
+          "numeric": 0.34536716531862804,
+          "abs_error": 4.923839114212569e-14,
+          "rel_error": 4.923839114212569e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.923839114212569e-14,
+      "max_rel_error": 4.923839114212569e-14,
+      "passed": true
+    },
+    {
+      "index": 74,
+      "expression": "atan(x)/11 - 1/11",
+      "derivative": "1/(11*(x^2 + 1))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.07996225781431164,
+          "numeric": 0.07996225781430584,
+          "abs_error": 5.800915303666443e-15,
+          "rel_error": 5.800915303666443e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.05930529774224731,
+          "numeric": 0.05930529774224942,
+          "abs_error": 2.1094237467877974e-15,
+          "rel_error": 2.1094237467877974e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.039926694588735094,
+          "numeric": 0.03992669458871949,
+          "abs_error": 1.5605572389887357e-14,
+          "rel_error": 1.5605572389887357e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.5605572389887357e-14,
+      "max_rel_error": 1.5605572389887357e-14,
+      "passed": true
+    },
+    {
+      "index": 75,
+      "expression": "x^2/(x^2 + 1)",
+      "derivative": "-2*x^3/(x^2 + 1)^2 + 2*x/(x^2 + 1)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.5725154178982292,
+          "numeric": 0.5725154178982323,
+          "abs_error": 3.1086244689504383e-15,
+          "rel_error": 3.1086244689504383e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.6213341259967982,
+          "numeric": 0.6213341259968037,
+          "abs_error": 5.551115123125783e-15,
+          "rel_error": 5.551115123125783e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.4359337816662805,
+          "numeric": 0.43593378166628516,
+          "abs_error": 4.6629367034256575e-15,
+          "rel_error": 4.6629367034256575e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 5.551115123125783e-15,
+      "max_rel_error": 5.551115123125783e-15,
+      "passed": true
+    },
+    {
+      "index": 76,
+      "expression": "sin(tanh(x)) - 1/25",
+      "derivative": "cos(tanh(x))/cosh(x)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.8204560195702952,
+          "numeric": 0.8204560195702892,
+          "abs_error": 5.995204332975845e-15,
+          "rel_error": 5.995204332975845e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.4968303698957708,
+          "numeric": 0.4968303698957482,
+          "abs_error": 2.2593038551121936e-14,
+          "rel_error": 2.2593038551121936e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.23572650879635262,
+          "numeric": 0.23572650879627302,
+          "abs_error": 7.960299086562372e-14,
+          "rel_error": 7.960299086562372e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 7.960299086562372e-14,
+      "max_rel_error": 7.960299086562372e-14,
+      "passed": true
+    },
+    {
+      "index": 77,
+      "expression": "3*x + tan(-x) - 1",
+      "derivative": "3 - 1/cos(-x)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.849562167830329,
+          "numeric": 1.8495621678302867,
+          "abs_error": 4.218847493575595e-14,
+          "rel_error": 2.2809979393796805e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.199122615848567,
+          "numeric": 1.199122615848791,
+          "abs_error": 2.240430063693566e-13,
+          "rel_error": 1.8683911337187917e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -2.4933406737815726,
+          "numeric": -2.4933406737811246,
+          "abs_error": 4.480860127387132e-13,
+          "rel_error": 1.79713112391944e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.480860127387132e-13,
+      "max_rel_error": 1.8683911337187917e-13,
+      "passed": true
+    },
+    {
+      "index": 78,
+      "expression": "exp(-2*x)",
+      "derivative": "-2*exp(-2*x)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.9542278310420688,
+          "numeric": -0.9542278310420549,
+          "abs_error": 1.3877787807814457e-14,
+          "rel_error": 1.3877787807814457e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.46447254945951766,
+          "numeric": -0.4644725494595478,
+          "abs_error": 3.0142555118573e-14,
+          "rel_error": 3.0142555118573e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.20870096950953007,
+          "numeric": -0.20870096950950018,
+          "abs_error": 2.989275493803234e-14,
+          "rel_error": 2.989275493803234e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 3.0142555118573e-14,
+      "max_rel_error": 3.0142555118573e-14,
+      "passed": true
+    },
+    {
+      "index": 79,
+      "expression": "-exp(-x + pi)",
+      "derivative": "exp(-x + pi)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 15.984070836187549,
+          "numeric": 15.984070836189307,
+          "abs_error": 1.758593271006248e-12,
+          "rel_error": 1.1002161395735571e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 11.151707816650443,
+          "numeric": 11.151707816648745,
+          "abs_error": 1.6981971384666394e-12,
+          "rel_error": 1.5228135155505846e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 7.475213297033124,
+          "numeric": 7.475213297032672,
+          "abs_error": 4.5208281562736374e-13,
+          "rel_error": 6.047758072760187e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.758593271006248e-12,
+      "max_rel_error": 1.5228135155505846e-13,
+      "passed": true
+    },
+    {
+      "index": 80,
+      "expression": "-x^6 + sqrt(1 + e^2)",
+      "derivative": "-6*x^5",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.0416063742,
+          "numeric": -0.041606374200103206,
+          "abs_error": 1.0320910792671611e-13,
+          "rel_error": 1.0320910792671611e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -1.2438429558,
+          "numeric": -1.2438429557997517,
+          "abs_error": 2.48245868306185e-13,
+          "rel_error": 1.995797517271955e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -11.054611075799995,
+          "numeric": -11.054611075798421,
+          "abs_error": 1.573852159708622e-12,
+          "rel_error": 1.4237064957934092e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.573852159708622e-12,
+      "max_rel_error": 1.995797517271955e-13,
+      "passed": true
+    },
+    {
+      "index": 81,
+      "expression": "atan(cos(atan(x)))",
+      "derivative": "-sin(atan(x))/((x^2 + 1)*(cos(atan(x))^2 + 1))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.16238891936546132,
+          "numeric": -0.16238891936546557,
+          "abs_error": 4.246603069191224e-15,
+          "rel_error": 4.246603069191224e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.2327812007224255,
+          "numeric": -0.23278120072241132,
+          "abs_error": 1.4183099139586375e-14,
+          "rel_error": 1.4183099139586375e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.22853002995688726,
+          "numeric": -0.22853002995689706,
+          "abs_error": 9.797718192317006e-15,
+          "rel_error": 9.797718192317006e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.4183099139586375e-14,
+      "max_rel_error": 1.4183099139586375e-14,
+      "passed": true
+    },
+    {
+      "index": 82,
+      "expression": "tanh(-2*x/(x^2 + 1))",
+      "derivative": "(4*x^2/(x^2 + 1)^2 - 2/(x^2 + 1))/cosh(-2*x/(x^2 + 1))^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.8981376908455211,
+          "numeric": -0.8981376908454861,
+          "abs_error": 3.497202527569243e-14,
+          "rel_error": 3.497202527569243e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.17933781473938532,
+          "numeric": -0.17933781473942662,
+          "abs_error": 4.1300296516055823e-14,
+          "rel_error": 4.1300296516055823e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.04537197660487525,
+          "numeric": 0.04537197660488176,
+          "abs_error": 6.50868248186498e-15,
+          "rel_error": 6.50868248186498e-15,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.1300296516055823e-14,
+      "max_rel_error": 4.1300296516055823e-14,
+      "passed": true
+    },
+    {
+      "index": 83,
+      "expression": "tanh(1)/(x^2 + 3)",
+      "derivative": "-2*x*tanh(1)/(x^2 + 3)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.05727353301852188,
+          "numeric": -0.05727353301854277,
+          "abs_error": 2.0893009544664665e-14,
+          "rel_error": 2.0893009544664665e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.08908688406218114,
+          "numeric": -0.08908688406219015,
+          "abs_error": 9.006684287271582e-15,
+          "rel_error": 9.006684287271582e-15,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.09409658240362338,
+          "numeric": -0.09409658240359263,
+          "abs_error": 3.0753177782116836e-14,
+          "rel_error": 3.0753177782116836e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 3.0753177782116836e-14,
+      "max_rel_error": 3.0753177782116836e-14,
+      "passed": true
+    },
+    {
+      "index": 84,
+      "expression": "3*x*exp(1/36)/2",
+      "derivative": "3*exp(1/36)/2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.5422507661565716,
+          "numeric": 1.5422507661565088,
+          "abs_error": 6.283862319378386e-14,
+          "rel_error": 4.074475083606759e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.5422507661565716,
+          "numeric": 1.5422507661565439,
+          "abs_error": 2.7755575615628914e-14,
+          "rel_error": 1.7996798072468017e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 1.5422507661565716,
+          "numeric": 1.5422507661566287,
+          "abs_error": 5.706546346573305e-14,
+          "rel_error": 3.700141683699288e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 6.283862319378386e-14,
+      "max_rel_error": 4.074475083606759e-14,
+      "passed": true
+    },
+    {
+      "index": 85,
+      "expression": "x^2 + 2*x - tan(x) + 3/2",
+      "derivative": "2*x + 2 - 1/cos(x)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.589562167830329,
+          "numeric": 1.589562167830384,
+          "abs_error": 5.484501741648273e-14,
+          "rel_error": 3.450322266498169e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.659122615848567,
+          "numeric": 1.6591226158486516,
+          "abs_error": 8.459899447643693e-14,
+          "rel_error": 5.0990200283156296e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -1.2333406737815729,
+          "numeric": -1.2333406737812382,
+          "abs_error": 3.346212196220222e-13,
+          "rel_error": 2.7131288761930857e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 3.346212196220222e-13,
+      "max_rel_error": 2.7131288761930857e-13,
+      "passed": true
+    },
+    {
+      "index": 86,
+      "expression": "cos(x^5/(x^2 + 2)^5)",
+      "derivative": "-sin(x^5/(x^2 + 2)^5)*(-10*x^6/(x^2 + 2)^6 + 5*x^4/(x^2 + 2)^5)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -2.853615762957483e-07,
+          "numeric": -2.853615781944146e-07,
+          "abs_error": 1.8986663323409625e-15,
+          "rel_error": 1.8986663323409625e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -1.568688426389326e-05,
+          "numeric": -1.5686884202417398e-05,
+          "abs_error": 6.147586237813252e-14,
+          "rel_error": 6.147586237813252e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -2.3215474472043073e-05,
+          "numeric": -2.3215474518704465e-05,
+          "abs_error": 4.6661391655926365e-14,
+          "rel_error": 4.6661391655926365e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 6.147586237813252e-14,
+      "max_rel_error": 6.147586237813252e-14,
+      "passed": true
+    },
+    {
+      "index": 87,
+      "expression": "cos(-x + atan(x) + 2)",
+      "derivative": "-sin(-x + atan(x) + 2)*(-1 + 1/(x^2 + 1))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.11026253814102879,
+          "numeric": 0.11026253814093907,
+          "abs_error": 8.971989817752046e-14,
+          "rel_error": 8.971989817752046e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.3289084062703319,
+          "numeric": 0.32890840627020407,
+          "abs_error": 1.2784218128558678e-13,
+          "rel_error": 1.2784218128558678e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.5548758140082743,
+          "numeric": 0.5548758140084156,
+          "abs_error": 1.412203687323199e-13,
+          "rel_error": 1.412203687323199e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.412203687323199e-13,
+      "max_rel_error": 1.412203687323199e-13,
+      "passed": true
+    },
+    {
+      "index": 88,
+      "expression": "atan(exp(x)) - atan(-x)",
+      "derivative": "exp(x)/(exp(x)^2 + 1) + 1/(x^2 + 1)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.347209115560607,
+          "numeric": 1.3472091155605845,
+          "abs_error": 2.2426505097428162e-14,
+          "rel_error": 1.6646639959896605e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.0434431668961295,
+          "numeric": 1.0434431668958788,
+          "abs_error": 2.5068835896036035e-13,
+          "rel_error": 2.4025109072884977e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.7317033653158289,
+          "numeric": 0.7317033653155244,
+          "abs_error": 3.0453417565468044e-13,
+          "rel_error": 3.0453417565468044e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 3.0453417565468044e-13,
+      "max_rel_error": 3.0453417565468044e-13,
+      "passed": true
+    },
+    {
+      "index": 89,
+      "expression": "sin(3^(x - 1))",
+      "derivative": "3^(x - 1)*cos(3^(x - 1))*ln(3)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.4824193733519551,
+          "numeric": 0.48241937335195334,
+          "abs_error": 1.7763568394002505e-15,
+          "rel_error": 1.7763568394002505e-15,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.6012177502892915,
+          "numeric": 0.6012177502894105,
+          "abs_error": 1.1901590823981678e-13,
+          "rel_error": 1.1901590823981678e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.5135883357152493,
+          "numeric": 0.51358833571514,
+          "abs_error": 1.0935696792557792e-13,
+          "rel_error": 1.0935696792557792e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.1901590823981678e-13,
+      "max_rel_error": 1.1901590823981678e-13,
+      "passed": true
+    },
+    {
+      "index": 90,
+      "expression": "-x*(atan(x) + sinh(x))/2",
+      "derivative": "-x*(cosh(x) + 1/(x^2 + 1))/2 - atan(x)/2 - sinh(x)/2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.7269716026606483,
+          "numeric": -0.7269716026606712,
+          "abs_error": 2.2870594307278225e-14,
+          "rel_error": 2.2870594307278225e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -1.4183431550305596,
+          "numeric": -1.4183431550305754,
+          "abs_error": 1.5765166949677223e-14,
+          "rel_error": 1.1115199374538788e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -2.3302577807626315,
+          "numeric": -2.330257780762153,
+          "abs_error": 4.782840790085174e-13,
+          "rel_error": 2.052494290361248e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.782840790085174e-13,
+      "max_rel_error": 2.052494290361248e-13,
+      "passed": true
+    },
+    {
+      "index": 91,
+      "expression": "(-x - 3 - pi)/(4*x^2/9 + 1)",
+      "derivative": "-8*x*(-x - 3 - pi)/(9*(4*x^2/9 + 1)^2) - 1/(4*x^2/9 + 1)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.9603294236552171,
+          "numeric": 0.960329423655732,
+          "abs_error": 5.149214388211476e-13,
+          "rel_error": 5.149214388211476e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 2.1062158440941268,
+          "numeric": 2.1062158440935073,
+          "abs_error": 6.195044477408373e-13,
+          "rel_error": 2.9413151053722283e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 2.3346304785656806,
+          "numeric": 2.3346304785652805,
+          "abs_error": 4.001243780749064e-13,
+          "rel_error": 1.713865991849509e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 6.195044477408373e-13,
+      "max_rel_error": 5.149214388211476e-13,
+      "passed": true
+    },
+    {
+      "index": 92,
+      "expression": "e*x - x + 81*e^4/16",
+      "derivative": "-1 + e",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 1.718281828459045,
+          "numeric": 1.7182818284592511,
+          "abs_error": 2.0605739337042905e-13,
+          "rel_error": 1.1992060321978531e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 1.718281828459045,
+          "numeric": 1.7182818284598826,
+          "abs_error": 8.375522497772181e-13,
+          "rel_error": 4.874359001561033e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 1.718281828459045,
+          "numeric": 1.7182818284647776,
+          "abs_error": 5.732525565349533e-12,
+          "rel_error": 3.3361963505552153e-12,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 5.732525565349533e-12,
+      "max_rel_error": 3.3361963505552153e-12,
+      "passed": true
+    },
+    {
+      "index": 93,
+      "expression": "sin(x)^2 + pi^12",
+      "derivative": "2*cos(x)*sin(x)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.6742879116281452,
+          "numeric": 0.6742879441137322,
+          "abs_error": 3.248558699819881e-08,
+          "rel_error": 3.248558699819881e-08,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.9938683634116449,
+          "numeric": 0.9938683648619594,
+          "abs_error": 1.4503145351341118e-09,
+          "rel_error": 1.4503145351341118e-09,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.7717526620201259,
+          "numeric": 0.7717527093417529,
+          "abs_error": 4.7321626950314055e-08,
+          "rel_error": 4.7321626950314055e-08,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 4.7321626950314055e-08,
+      "max_rel_error": 4.7321626950314055e-08,
+      "passed": true
+    },
+    {
+      "index": 94,
+      "expression": "-x^2 + ln(x^2 + 1)",
+      "derivative": "-2*x + 2*x/(x^2 + 1)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.08910722139150318,
+          "numeric": -0.08910722139152301,
+          "abs_error": 1.983135877736686e-14,
+          "rel_error": 1.983135877736686e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.5075569182595081,
+          "numeric": -0.5075569182594929,
+          "abs_error": 1.5210055437364645e-14,
+          "rel_error": 1.5210055437364645e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -1.2674223725240457,
+          "numeric": -1.267422372523955,
+          "abs_error": 9.059419880941277e-14,
+          "rel_error": 7.147909076987199e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 9.059419880941277e-14,
+      "max_rel_error": 7.147909076987199e-14,
+      "passed": true
+    },
+    {
+      "index": 95,
+      "expression": "exp(cos(x))",
+      "derivative": "-exp(cos(x))*sin(x)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.9186531684678355,
+          "numeric": -0.9186531684676928,
+          "abs_error": 1.4266365866433262e-13,
+          "rel_error": 1.4266365866433262e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -1.4049668390478398,
+          "numeric": -1.4049668390476304,
+          "abs_error": 2.0938806244430452e-13,
+          "rel_error": 1.4903416694603905e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -1.3856782723956695,
+          "numeric": -1.3856782723955618,
+          "abs_error": 1.0769163338864018e-13,
+          "rel_error": 7.771763152672837e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 2.0938806244430452e-13,
+      "max_rel_error": 1.4903416694603905e-13,
+      "passed": true
+    },
+    {
+      "index": 96,
+      "expression": "atan(e) - sin(x) + 3/2",
+      "derivative": "-cos(x)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.9323273456060345,
+          "numeric": -0.9323273456061469,
+          "abs_error": 1.1246559239452836e-13,
+          "rel_error": 1.1246559239452836e-13,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.7451744023448704,
+          "numeric": -0.7451744023450465,
+          "abs_error": 1.7608137170554983e-13,
+          "rel_error": 1.7608137170554983e-13,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.4266598079301574,
+          "numeric": -0.42665980793011316,
+          "abs_error": 4.424238753131249e-14,
+          "rel_error": 4.424238753131249e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.7608137170554983e-13,
+      "max_rel_error": 1.7608137170554983e-13,
+      "passed": true
+    },
+    {
+      "index": 97,
+      "expression": "-cos(x)*sin(-x)",
+      "derivative": "cos(x)*cos(-x) + sin(x)*sin(-x)",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.7384685587295879,
+          "numeric": 0.7384685587296232,
+          "abs_error": 3.530509218307998e-14,
+          "rel_error": 3.530509218307998e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.11056977982006955,
+          "numeric": 0.11056977982008892,
+          "abs_error": 1.9373391779708982e-14,
+          "rel_error": 1.9373391779708982e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.6359228165940023,
+          "numeric": -0.6359228165938757,
+          "abs_error": 1.2656542480726785e-13,
+          "rel_error": 1.2656542480726785e-13,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 1.2656542480726785e-13,
+      "max_rel_error": 1.2656542480726785e-13,
+      "passed": true
+    },
+    {
+      "index": 98,
+      "expression": "cos(x/(5*(x^2 + 3)))",
+      "derivative": "-sin(x/(5*x^2 + 15))*(-10*x^2/(5*x^2 + 15)^2 + 1/(5*x^2 + 15))",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -0.001372637717899912,
+          "numeric": -0.0013726377178005821,
+          "abs_error": 9.932983255356298e-14,
+          "rel_error": 9.932983255356298e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -0.0016332472930312987,
+          "numeric": -0.0016332472930508102,
+          "abs_error": 1.9511519136483635e-14,
+          "rel_error": 1.9511519136483635e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -0.0009950834397344233,
+          "numeric": -0.000995083439721113,
+          "abs_error": 1.3310316390735544e-14,
+          "rel_error": 1.3310316390735544e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 9.932983255356298e-14,
+      "max_rel_error": 9.932983255356298e-14,
+      "passed": true
+    },
+    {
+      "index": 99,
+      "expression": "tanh(-1/3)^5/(4*x^2 + 1)",
+      "derivative": "-8*x*tanh(-1/3)^5/(4*x^2 + 1)^2",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": 0.004245855261685435,
+          "numeric": 0.004245855261685761,
+          "abs_error": 3.2612801348363973e-16,
+          "rel_error": 3.2612801348363973e-16,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": 0.002045837781347878,
+          "numeric": 0.0020458377813476437,
+          "abs_error": 2.3418766925686896e-16,
+          "rel_error": 2.3418766925686896e-16,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": 0.00083256504640932,
+          "numeric": 0.0008325650464091265,
+          "abs_error": 1.9353008778866254e-16,
+          "rel_error": 1.9353008778866254e-16,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 3.2612801348363973e-16,
+      "max_rel_error": 3.2612801348363973e-16,
+      "passed": true
+    },
+    {
+      "index": 100,
+      "expression": "-2*x*(x + pi)",
+      "derivative": "-4*x - 2*pi",
+      "points": [
+        {
+          "x": 0.37,
+          "symbolic": -7.763185307179587,
+          "numeric": -7.763185307179807,
+          "abs_error": 2.2026824808563106e-13,
+          "rel_error": 2.8373436852256415e-14,
+          "passed": true
+        },
+        {
+          "x": 0.73,
+          "symbolic": -9.203185307179586,
+          "numeric": -9.20318530717885,
+          "abs_error": 7.354117315117037e-13,
+          "rel_error": 7.990839116734882e-14,
+          "passed": true
+        },
+        {
+          "x": 1.13,
+          "symbolic": -10.803185307179586,
+          "numeric": -10.803185307179355,
+          "abs_error": 2.3092638912203256e-13,
+          "rel_error": 2.137576858637826e-14,
+          "passed": true
+        }
+      ],
+      "max_abs_error": 7.354117315117037e-13,
+      "max_rel_error": 7.990839116734882e-14,
+      "passed": true
+    }
+  ],
+  "elapsed_seconds": 0.1310897001530975
+}
